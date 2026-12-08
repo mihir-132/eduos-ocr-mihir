@@ -1,0 +1,39 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OCR language models
+tessdata/
+
+# Local educational documents
+inputs/
+
+# Generated application outputs
+outputs/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
